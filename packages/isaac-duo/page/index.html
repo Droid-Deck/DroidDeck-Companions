@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Isaac Duo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="/droiddeck/bridge.js"></script>
+</head>
+<body>
+  <div id="waiting" class="overlay">
+    <div class="big">Waiting for Isaac</div>
+    <div class="small" id="waiting-hint">Start a run. The mod connects within a couple of seconds.</div>
+  </div>
+  <main id="run" hidden>
+    <header>
+      <span id="floor"></span>
+      <span id="curses"></span>
+      <span class="spacer"></span>
+      <span id="time"></span>
+      <span id="seed"></span>
+    </header>
+    <section id="left">
+      <div id="map-box"><canvas id="map"></canvas><div id="lost" hidden>?</div></div>
+      <div id="pickups">
+        <div class="pick"><span class="glyph coin">¢</span><b id="coins">0</b></div>
+        <div class="pick"><span class="glyph bomb">●</span><b id="bombs">0</b></div>
+        <div class="pick"><span class="glyph key">⚷</span><b id="keys">0</b></div>
+      </div>
+    </section>
+    <section id="right">
+      <div id="slots">
+        <button id="active" class="slot" data-cmd="use_active"><span class="label">Active</span><span class="name"></span><span class="charge"><i></i></span></button>
+        <button id="active2" class="slot" data-cmd="swap_active" hidden><span class="label">Schoolbag · tap swaps</span><span class="name"></span><span class="charge"><i></i></span></button>
+        <button id="pocket" class="slot" data-cmd="use_pocket" data-hold="drop_pocket"><span class="label">Pocket</span><span class="name"></span></button>
+        <button id="trinket0" class="slot trinket" data-hold="drop_trinket"><span class="label">Trinket</span><span class="name"></span></button>
+        <button id="trinket1" class="slot trinket" data-hold="drop_trinket1" hidden><span class="label">Trinket</span><span class="name"></span></button>
+      </div>
+      <div id="slots-hint">Tap to use · hold to drop</div>
+      <div id="tabs">
+        <button data-tab="desc" class="on">Nearby</button>
+        <button data-tab="stats">Stats</button>
+        <button data-tab="items">Items</button>
+      </div>
+      <div id="desc" class="tab"></div>
+      <div id="stats" class="tab" hidden></div>
+      <div id="items" class="tab" hidden></div>
+    </section>
+    <div id="paused" hidden>Paused</div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

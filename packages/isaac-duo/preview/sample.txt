@@ -1,0 +1,27 @@
+HELLO	2
+RGON	1
+MODE	game
+SEED	K4ZD 9LMF
+PAUSE	0
+FLOOR	Basement II	1
+TIME	754
+PICK	17	3	2	0	0
+STAT	1.20	3.02	5.25	6.50	1.10	1.00	34	0	9
+DEFC	1	The Sad Onion	gfx/items/collectibles/001.png	3	0	0
+DEFC	4	Cricket's Head	gfx/items/collectibles/004.png	4	0	0
+DEFC	12	Magic Mushroom	gfx/items/collectibles/012.png	4	0	0
+DEFC	33	The Bible	gfx/items/collectibles/033.png	2	4	1
+DEFC	45	Yum Heart	gfx/items/collectibles/045.png	1	4	1
+DEFC	118	Brimstone	gfx/items/collectibles/118.png	4	0	0
+DEFC	149	Ipecac	gfx/items/collectibles/149.png	3	0	0
+DEFC	534	Schoolbag	gfx/items/collectibles/534.png	2	0	0
+DEFT	19	Paper Clip	gfx/items/trinkets/019.png
+DEFT	32	Rainbow Worm	gfx/items/trinkets/032.png
+ACT	33	3	0
+ACT2	45	4	0
+POCK	card	4	The Hermit
+TRNK	32787	32
+ITEMS	1,4,12,118,149,534
+EIDCOL	ColorRed=E25D4E,ColorYellow=F2D45C
+DESC	c	149	Ipecac	eid	3	{{ArrowUp}} +40 damage up#Tears become {{ColorYellow}}explosive{{CR}} lobbed shots#{{ArrowDown}} x0.33 tears
+MAP	0	84	84:1:1:7:1,83:1:1:7:1,85:6:1:7:1,71:1:4:7:1,97:4:1:5:0,82:1:2:5:0,70:1:1:5:0,55:8:5:4:0,99:1:7:4:0,87:1:1:5:0,61:10:1:5:0

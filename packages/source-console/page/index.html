@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Source Console</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="/droiddeck/bridge.js"></script>
+</head>
+<body>
+  <div id="waiting" class="overlay">
+    <div class="big">Waiting for the game</div>
+    <div class="small">The console opens once the game has started.</div>
+  </div>
+  <main id="main" hidden>
+    <header>
+      <span class="label">Map</span>
+      <span id="map">—</span>
+      <span class="spacer"></span>
+      <span id="note"></span>
+    </header>
+    <section id="actions">
+      <button data-cmd="save quick" data-note="Saved">Quick save</button>
+      <button data-cmd="load quick" data-note="Loading">Quick load</button>
+      <button data-cmd="load autosave" data-note="Loading">Load autosave</button>
+      <button data-cmd="jpeg" data-note="Screenshot taken">Screenshot</button>
+      <button data-cmd="toggle closecaption" data-note="Captions toggled">Captions</button>
+      <button data-cmd="toggle cl_showfps 0 1" data-note="FPS counter toggled">FPS counter</button>
+    </section>
+    <section id="log-box">
+      <div class="label">Console</div>
+      <pre id="log"></pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

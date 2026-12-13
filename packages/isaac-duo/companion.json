@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "id": "isaac-duo",
+  "name": "Isaac Duo",
+  "version": "1.0.0",
+  "author": "Kyss007 (mod), DroidDeck (page)",
+  "description": "Map, pickups, items, stats and the nearest item's description on the bottom screen; tap to use your active and pocket items.",
+  "games": [
+    {
+      "steam": 250900
+    }
+  ],
+  "page": "page/index.html",
+  "link": {
+    "listen": "tcp://127.0.0.1:19832",
+    "framing": "lines"
+  },
+  "install": {
+    "files": [
+      {
+        "from": "game/mods/isaacduo",
+        "to": "mods/isaacduo"
+      }
+    ],
+    "downloads": [
+      {
+        "url": "https://github.com/TeamREPENTOGON/Launcher/releases/download/v0.4.9-beta/REPENTOGONLauncher.zip",
+        "sha256": "7e4a45d8b9f099ea79e42f86bc24c2a05b35e239d7bc4d597c11b5bceaccfd6a",
+        "to": "REPENTOGONLauncher",
+        "unzip": true,
+        "ifMissing": "REPENTOGONLauncher/REPENTOGONLauncher.exe"
+      }
+    ],
+    "exe": {
+      "replace": "isaac-ng.exe",
+      "with": "REPENTOGONLauncher/REPENTOGONLauncher.exe"
+    },
+    "args": [
+      "--luadebug",
+      "--stealth-mode"
+    ]
+  },
+  "permissions": [
+    "commands",
+    "game-files:read"
+  ]
+}
