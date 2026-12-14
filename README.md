@@ -11,7 +11,7 @@ Companion pages for PC games on the bottom screen of dual-screen handhelds (AYN 
 | | Package | Game | How it talks to the game |
 | --- | --- | --- | --- |
 | <img src="screenshots/isaac-duo.png" width="360"> | **[Isaac Duo](packages/isaac-duo)**<br>Map, pickups, items, stats and item descriptions; tap to use your active and pocket items. | The Binding of Isaac: Repentance(+) | [isaacDuo](https://github.com/Kyss007/isaacDuo)'s Lua mod by Kyss007, unchanged, with the REPENTOGON launcher fetched from its official release |
-| <img src="screenshots/source-console.png" width="360"> | **[Source Console](packages/source-console)**<br>Quick save and load, the current map and the live console. | Portal | The game's own console port (`-netconport`), password-protected with a secret DroidDeck makes. No mod. |
+| <img src="screenshots/source-console.png" width="360"> | **[Source Console](packages/source-console)**<br>Quick save and load, the current map and the live console. | Portal 2 | The game's own console port (`-netconport`), password-protected with a secret DroidDeck makes. No mod. |
 
 ## How it works
 

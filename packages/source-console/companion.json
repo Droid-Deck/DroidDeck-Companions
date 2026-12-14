@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "author": "DroidDeck",
   "description": "Quick save and load, the current map and the game's console on the bottom screen, through Source's own console port. No mod needed.",
-  "games": [{ "steam": 400 }],
+  "games": [{ "steam": 620 }],
   "page": "page/index.html",
   "link": { "connect": "tcp://127.0.0.1:27120", "framing": "lines", "token": true, "hello": "PASS {token}" },
   "install": {

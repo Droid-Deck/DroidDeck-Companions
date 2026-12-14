@@ -18,6 +18,23 @@
       "sha256": "3668e796a28917d3c4258ebfd31ecbae3f13ad9601a30d87c9524aa005c24f19",
       "size": 32253,
       "screenshot": "screenshots/isaac-duo.png"
+    },
+    {
+      "id": "source-console",
+      "name": "Source Console",
+      "version": "1.0.0",
+      "author": "DroidDeck",
+      "description": "Quick save and load, the current map and the game's console on the bottom screen, through Source's own console port. No mod needed.",
+      "games": [
+        620
+      ],
+      "permissions": [
+        "commands"
+      ],
+      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/source-console-1.0.0/source-console-1.0.0.ddcompanion",
+      "sha256": "34441dd60e10f39bea6b9050413bdda8a94eaa2dcb57097df513581391c8b78e",
+      "size": 3057,
+      "screenshot": "screenshots/source-console.png"
     }
   ]
 }
