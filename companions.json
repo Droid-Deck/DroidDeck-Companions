@@ -22,7 +22,7 @@
     {
       "id": "skyrim-dual-screen",
       "name": "Skyrim Dual Screen",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "andreyvelsk (plugin), DroidDeck (page)",
       "description": "Health, magicka and stamina, your eight hotkeys, favourites, spells, shouts, skills and quests on the bottom screen; tap to equip, cast or drink. Needs SKSE and the Address Library.",
       "games": [
@@ -32,9 +32,9 @@
         "commands",
         "game-files:read"
       ],
-      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/skyrim-dual-screen-1.0.0/skyrim-dual-screen-1.0.0.ddcompanion",
-      "sha256": "bc155bab78b271c14c77520788ddb2048563520cc0cf4b21ce604aac9cb71ded",
-      "size": 9763,
+      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/skyrim-dual-screen-1.0.1/skyrim-dual-screen-1.0.1.ddcompanion",
+      "sha256": "60f13ad4b14ca36b239343bab46976189f318f6ab98f2edf47ca353d44972752",
+      "size": 10145,
       "screenshot": "screenshots/skyrim-dual-screen.png"
     },
     {
