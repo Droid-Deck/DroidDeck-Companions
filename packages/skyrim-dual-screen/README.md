@@ -4,6 +4,13 @@ Health, magicka and stamina, level, gold and carry weight above five tabs: your 
 
 It talks to the [SkyrimWebSocket](https://github.com/andreyvelsk/SkyrimWebSocket) SKSE plugin by andreyvelsk (MIT) on `ws://127.0.0.1:8765`.
 
+## Screens
+
+On an AYN Thor, fed by the mock in `preview/`, so the data is a sample save. The last one is what the page shows until SKSE and the plugin are in place.
+
+<p><img src="../../screenshots/skyrim-dual-screen/hotkeys.png" width="400" alt="hotkeys"> <img src="../../screenshots/skyrim-dual-screen/items.png" width="400" alt="items"> <img src="../../screenshots/skyrim-dual-screen/magic.png" width="400" alt="magic"></p>
+<p><img src="../../screenshots/skyrim-dual-screen/skills.png" width="400" alt="skills"> <img src="../../screenshots/skyrim-dual-screen/quests.png" width="400" alt="quests"> <img src="../../screenshots/skyrim-dual-screen/waiting.png" width="400" alt="waiting"></p>
+
 ## What DroidDeck sets up
 
 - **SkyrimWebSocket.dll 1.16.3** from the [project's release](https://github.com/andreyvelsk/SkyrimWebSocket/releases/tag/v1.16.3), pinned by sha256, in `Data/SKSE/Plugins`.
