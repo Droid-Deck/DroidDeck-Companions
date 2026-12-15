@@ -4,7 +4,7 @@
     {
       "id": "isaac-duo",
       "name": "Isaac Duo",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Kyss007 (mod), DroidDeck (page)",
       "description": "Map, pickups, items, stats and the nearest item's description on the bottom screen; tap to use your active and pocket items.",
       "games": [
@@ -14,9 +14,9 @@
         "commands",
         "game-files:read"
       ],
-      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/isaac-duo-1.0.0/isaac-duo-1.0.0.ddcompanion",
-      "sha256": "3668e796a28917d3c4258ebfd31ecbae3f13ad9601a30d87c9524aa005c24f19",
-      "size": 32253,
+      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/isaac-duo-1.0.1/isaac-duo-1.0.1.ddcompanion",
+      "sha256": "d6e318fb88111b89a4a8fe52318a82a8496745f9a2e19bc89ae8557cb0d166b9",
+      "size": 32445,
       "screenshot": "screenshots/isaac-duo.png"
     },
     {
@@ -57,7 +57,7 @@
     {
       "id": "stardew-dual-screen",
       "name": "Stardew Dual Screen",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Profmags (mod), DroidDeck (page)",
       "description": "Your day, gold, energy, hotbar, backpack, quests, crops, machines, friends and bundles on the bottom screen; tap the hotbar to switch tools.",
       "games": [
@@ -66,9 +66,9 @@
       "permissions": [
         "commands"
       ],
-      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/stardew-dual-screen-1.0.0/stardew-dual-screen-1.0.0.ddcompanion",
-      "sha256": "63307cdcf648ee94224713b28aeee0987cc28ad39dce4c1dc95264ed39277a4b",
-      "size": 9602,
+      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/stardew-dual-screen-1.0.1/stardew-dual-screen-1.0.1.ddcompanion",
+      "sha256": "f47d75f1603bc6850e45db5eb9d501a77da79dee55fe6ecc4e14c701239b4077",
+      "size": 10114,
       "screenshot": "screenshots/stardew-dual-screen.png"
     },
     {
