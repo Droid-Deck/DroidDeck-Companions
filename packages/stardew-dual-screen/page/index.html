@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Stardew Dual Screen</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="/droiddeck/bridge.js"></script>
+</head>
+<body>
+  <div id="waiting" class="overlay">
+    <div class="big" id="waiting-title">Waiting for Stardew Valley</div>
+    <div class="small" id="waiting-hint">The dual-screen mod connects once SMAPI has loaded. The first start after turning this on takes a little longer.</div>
+  </div>
+  <main id="farm" hidden>
+    <header>
+      <img class="icon" id="weather-icon" alt="">
+      <div class="when">
+        <b id="date"></b>
+        <span id="place"></span>
+      </div>
+      <span class="spacer"></span>
+      <b id="clock"></b>
+      <span class="gold"><img class="icon" id="coin" alt=""><b id="gold"></b></span>
+    </header>
+    <div id="bars">
+      <div class="bar energy"><span>Energy</span><i><em id="energy-fill"></em></i><b id="energy"></b></div>
+      <div class="bar health"><span>Health</span><i><em id="health-fill"></em></i><b id="health"></b></div>
+    </div>
+    <div id="hotbar-row">
+      <button class="shift" id="shift-back" aria-label="Previous row">‹</button>
+      <div id="hotbar" class="grid"></div>
+      <button class="shift" id="shift-next" aria-label="Next row">›</button>
+    </div>
+    <nav id="tabs">
+      <button data-tab="today" class="on">Today</button>
+      <button data-tab="bag">Bag</button>
+      <button data-tab="quests">Quests</button>
+      <button data-tab="farm-tab">Farm</button>
+      <button data-tab="friends">Friends</button>
+      <button data-tab="bundles">Bundles</button>
+    </nav>
+    <section id="today" class="tab on"></section>
+    <section id="bag" class="tab">
+      <div id="backpack" class="grid"></div>
+      <div class="actions"><button id="sort">Sort</button><span class="hint">Tap a hotbar item to hold it · press and hold food to eat it</span></div>
+    </section>
+    <section id="quests" class="tab"></section>
+    <section id="farm-tab" class="tab"></section>
+    <section id="friends" class="tab"></section>
+    <section id="bundles" class="tab"></section>
+  </main>
+  <div id="toast" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

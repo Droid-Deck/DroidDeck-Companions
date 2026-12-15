@@ -1,0 +1,34 @@
+{
+  "format": 1,
+  "id": "stardew-dual-screen",
+  "name": "Stardew Dual Screen",
+  "version": "1.0.0",
+  "author": "Profmags (mod), DroidDeck (page)",
+  "description": "Your day, gold, energy, hotbar, backpack, quests, crops, machines, friends and bundles on the bottom screen; tap the hotbar to switch tools.",
+  "games": [{ "steam": 413150 }],
+  "page": "page/index.html",
+  "link": { "connect": "ws://127.0.0.1:7786", "framing": "lines", "hello": "{\"type\":\"refresh\"}" },
+  "install": {
+    "downloads": [
+      {
+        "url": "https://github.com/Pathoschild/SMAPI/releases/download/4.5.2/SMAPI-4.5.2-installer.zip",
+        "sha256": "dd01ddca7b566bfe0d3b3d2d03833496abc56c53da976241f2ab443f5484acc4",
+        "unzip": true,
+        "from": "SMAPI 4.5.2 installer/internal/windows/install.dat",
+        "ifMissing": "StardewModdingAPI.exe"
+      },
+      {
+        "url": "https://github.com/JoeCorrell/AYN-Thor-Dualscreen-Mods/releases/download/v2.0/StardewDualScreenMod.zip",
+        "sha256": "bc0dd16b968e74d69dc7da1e5f8282eca9e093d487e5145899d029f999347243",
+        "to": "Mods/StardewDualScreenMod",
+        "unzip": true,
+        "from": "StardewDualScreenMod"
+      }
+    ],
+    "copies": [
+      { "from": "Stardew Valley.deps.json", "to": "StardewModdingAPI.deps.json", "ifMissing": "StardewModdingAPI.deps.json" }
+    ],
+    "exe": { "replace": "Stardew Valley.exe", "with": "StardewModdingAPI.exe" }
+  },
+  "permissions": ["commands"]
+}
