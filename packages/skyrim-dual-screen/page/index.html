@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Skyrim Dual Screen</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="/droiddeck/bridge.js"></script>
+</head>
+<body>
+  <div id="waiting" class="overlay">
+    <div class="rune">ᛟ</div>
+    <div class="big" id="waiting-title">Waiting for Skyrim</div>
+    <div class="small" id="waiting-hint">Load a save. The page connects once the game is running.</div>
+    <ul id="setup" hidden></ul>
+  </div>
+  <main id="app" hidden>
+    <header>
+      <div class="vitals">
+        <div class="vital health"><i><em id="hp"></em></i><span id="hp-n"></span></div>
+        <div class="vital magicka"><i><em id="mp"></em></i><span id="mp-n"></span></div>
+        <div class="vital stamina"><i><em id="sp"></em></i><span id="sp-n"></span></div>
+      </div>
+      <div class="facts">
+        <span id="level"></span>
+        <span id="gold"></span>
+        <span id="carry"></span>
+      </div>
+      <div class="xp"><em id="xp"></em></div>
+      <div id="state"></div>
+    </header>
+    <nav id="tabs">
+      <button data-tab="hotkeys" class="on">Hotkeys</button>
+      <button data-tab="items">Items</button>
+      <button data-tab="magic">Magic</button>
+      <button data-tab="skills">Skills</button>
+      <button data-tab="quests">Quests</button>
+    </nav>
+    <section id="hotkeys" class="tab on"></section>
+    <section id="items" class="tab">
+      <div id="item-cats" class="subtabs"></div>
+      <div id="item-list" class="list"></div>
+    </section>
+    <section id="magic" class="tab">
+      <div id="magic-cats" class="subtabs"></div>
+      <div id="magic-list" class="list"></div>
+    </section>
+    <section id="skills" class="tab"></section>
+    <section id="quests" class="tab"></section>
+  </main>
+  <div id="toast" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
