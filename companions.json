@@ -40,7 +40,7 @@
     {
       "id": "source-console",
       "name": "Source Console",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "DroidDeck",
       "description": "Quick save and load, the current map and the game's console on the bottom screen, through Source's own console port. No mod needed.",
       "games": [
@@ -49,9 +49,9 @@
       "permissions": [
         "commands"
       ],
-      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/source-console-1.0.0/source-console-1.0.0.ddcompanion",
-      "sha256": "34441dd60e10f39bea6b9050413bdda8a94eaa2dcb57097df513581391c8b78e",
-      "size": 3057,
+      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/source-console-1.0.1/source-console-1.0.1.ddcompanion",
+      "sha256": "aeb627eea46bea676480b3164ff1e20c7053d8f0a5ddd0d722336ce64ea1f06f",
+      "size": 3198,
       "screenshot": "screenshots/source-console.png"
     },
     {
