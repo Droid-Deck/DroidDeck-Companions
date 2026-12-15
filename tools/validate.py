@@ -101,6 +101,13 @@ def manifest(data):
     need(len(args) <= 32 and all(isinstance(a, str) and a and len(a) <= 256 and not control(a) for a in args), "args must be at most 32 plain strings")
     env = install.get("env", {})
     need(all(ENV_NAME.fullmatch(k) and isinstance(v, str) and len(v) <= 1024 and not control(v) for k, v in env.items()), "env has an invalid name or value")
+    for item in data.get("requires", []):
+        need(0 < len(str(item.get("name", "")).strip()) <= 80, "requires.name must be 1 to 80 characters")
+        need(re.fullmatch(r"[a-z0-9]+/\d+", str(item.get("nexus", ""))), "requires.nexus must be <game>/<mod id>")
+        present = item.get("present", [])
+        need(present, "requires.present needs a file that shows the mod is installed")
+        for path in present:
+            relative(path, "requires.present")
     return data
 
 

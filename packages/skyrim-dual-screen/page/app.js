@@ -193,12 +193,12 @@ async function checkSetup() {
   setupChecked = true;
   const has = async (path) => { try { return (await fetch(droiddeck.gameFileUrl(path))).ok; } catch (e) { return false; } };
   const missing = [];
-  if (!(await has("skse64_loader.exe"))) missing.push("<b>SKSE64</b> for your Skyrim version: copy skse64_loader.exe, its DLLs and Data/Scripts into the Skyrim Special Edition folder (Nexus Mods or skse.silverlock.org)");
+  if (!(await has("skse64_loader.exe"))) missing.push("<b>SKSE64</b> for your Skyrim version: copy skse64_loader.exe, its DLLs and Data/Scripts into the Skyrim Special Edition folder (Nexus Mods or skse.silverlock.org). DroidDeck can fetch it: Companions tab, this package, Get.");
   // The page cannot list a folder, so it looks for the Address Library files of the game versions SkyrimWebSocket supports.
   const libraries = ["versionlib-1-7-104-0.bin", "versionlib-1-6-1179-0.bin", "versionlib-1-6-1170-0.bin", "version-1-5-97-0.bin"];
   let library = false;
   for (const name of libraries) if (!library) library = await has("Data/SKSE/Plugins/" + name);
-  if (!library) missing.push("<b>Address Library for SKSE Plugins</b> (All in One) in Data/SKSE/Plugins (Nexus Mods)");
+  if (!library) missing.push("<b>Address Library for SKSE Plugins</b> (All in One) in Data/SKSE/Plugins (Nexus Mods). DroidDeck can fetch it: Companions tab, this package, Get.");
   if (!(await has("Data/SKSE/Plugins/SkyrimWebSocket.dll"))) missing.push("<b>SkyrimWebSocket.dll</b>: turn this package off and on again to reinstall it");
   if (!missing.length) return;
   $("setup").innerHTML = `<li>Still needed in the game folder:</li>` + missing.map((m) => `<li>• ${m}</li>`).join("") + `<li>Then restart Skyrim.</li>`;

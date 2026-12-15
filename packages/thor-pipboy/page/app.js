@@ -226,8 +226,8 @@ async function checkSetup() {
   setupChecked = true;
   const has = async (path) => { try { return (await fetch(droiddeck.gameFileUrl(path))).ok; } catch (e) { return false; } };
   const missing = [];
-  if (!(await has("f4se_loader.exe"))) missing.push("<b>F4SE 0.7.x</b> for Fallout 4 1.11.240: copy f4se_loader.exe, its DLL and Data/Scripts into the Fallout 4 folder (f4se.silverlock.org)");
-  if (!(await has("Data/F4SE/Plugins/version-1-11-240-0.bin"))) missing.push("<b>Address Library for F4SE Plugins</b>: version-1-11-240-0.bin in Data/F4SE/Plugins (Nexus Mods)");
+  if (!(await has("f4se_loader.exe"))) missing.push("<b>F4SE 0.7.x</b> for Fallout 4 1.11.240: copy f4se_loader.exe, its DLL and Data/Scripts into the Fallout 4 folder (Nexus Mods or f4se.silverlock.org). DroidDeck can fetch it: Companions tab, this package, Get.");
+  if (!(await has("Data/F4SE/Plugins/version-1-11-240-0.bin"))) missing.push("<b>Address Library for F4SE Plugins</b>: version-1-11-240-0.bin in Data/F4SE/Plugins (Nexus Mods). DroidDeck can fetch it: Companions tab, this package, Get.");
   if (!(await has("Data/F4SE/Plugins/ThorPipBoy.dll"))) missing.push("<b>ThorPipBoy.dll</b>: turn this package off and on again to reinstall it");
   if (!missing.length) return;
   $("setup").innerHTML = `<li>Still needed in the game folder:</li>` + missing.map((m) => `<li>• ${m}</li>`).join("") + `<li>Then restart Fallout 4.</li>`;
