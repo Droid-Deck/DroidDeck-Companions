@@ -20,8 +20,8 @@ On an AYN Thor, fed by the mock in `preview/`, so the data is a sample save. The
 
 SKSE and the Address Library may not be redistributed, so copy them into the Skyrim Special Edition folder once (the page lists what is missing):
 
-- [SKSE64](https://skse.silverlock.org/) for your game version: `skse64_loader.exe`, its DLL and `Data/Scripts`.
-- [Address Library for SKSE Plugins](https://www.nexusmods.com/skyrimspecialedition/mods/32444): the `.bin` for your version in `Data/SKSE/Plugins`.
+- SKSE64 for your game version: `skse64_loader.exe`, its DLL and `Data/Scripts`. The build for the current Steam game (1.7.104) is on [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/30379?tab=files); older builds are on [skse.silverlock.org](https://skse.silverlock.org/).
+- [Address Library for SKSE Plugins](https://www.nexusmods.com/skyrimspecialedition/mods/32444?tab=files), the All in One file: its `.bin` files go in `Data/SKSE/Plugins`.
 
 ## Working on the page
 
