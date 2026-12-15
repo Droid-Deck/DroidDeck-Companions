@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "thor-pipboy",
+  "name": "Thor Pip-Boy",
+  "version": "1.0.0",
+  "author": "harmssi (plugin), DroidDeck (page)",
+  "description": "A green-screen Pip-Boy for Fallout 4: stats, S.P.E.C.I.A.L., inventory, quests, map, radio and favourites; tap to equip or use. Needs F4SE and the Address Library for 1.11.240.",
+  "games": [{ "steam": 377160 }],
+  "page": "page/index.html",
+  "link": { "connect": "ws://127.0.0.1:8767", "framing": "lines" },
+  "install": {
+    "downloads": [
+      {
+        "url": "https://github.com/harmssi/thor-pipboy/releases/download/v0.2.0/ThorPipBoy.dll",
+        "sha256": "9ebdfd49f077533a6bec83a79928e2e811c734ec8f2691c2a7ae6e262bdb40f1",
+        "to": "Data/F4SE/Plugins/ThorPipBoy.dll"
+      }
+    ],
+    "exe": { "replace": "Fallout4Launcher.exe", "with": "f4se_loader.exe" }
+  },
+  "permissions": ["commands", "game-files:read"]
+}
