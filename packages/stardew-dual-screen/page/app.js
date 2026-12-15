@@ -21,7 +21,8 @@ droiddeck.onMessage((text) => {
     case "sdv_quests": S.quests = m.quests || []; break;
     case "sdv_orders": S.orders = m.orders || []; break;
     case "sdv_villagers": S.villagers = m.villagers || []; break;
-    case "sdv_crops": S.crops = m.crops || []; break;
+    // Some maps (the Forest, Ginger Island) hold scenery crops with no harvest item; the mod lists them as "(O)".
+    case "sdv_crops": S.crops = (m.crops || []).filter((c) => c.id && c.id !== "(O)"); break;
     case "sdv_machines": S.machines = m.machines || []; break;
     case "sdv_animals": S.animals = m.animals || []; break;
     case "sdv_pet": S.pet = m; break;
@@ -190,9 +191,12 @@ function duration(minutes) {
   return `${minutes} min`;
 }
 
+// Android's WebView draws "♥" as a red emoji whatever the colour, so empty hearts would look full.
+const HEART = '<svg viewBox="0 0 10 9" aria-hidden="true"><path d="M5 9 .9 4.8A2.5 2.5 0 0 1 5 1.4a2.5 2.5 0 0 1 4.1 3.4Z"/></svg>';
+
 function hearts(n, max) {
   n = Math.max(0, Math.min(max, Math.round(n || 0)));
-  return `<span class="hearts">${"♥".repeat(n)}<s>${"♥".repeat(max - n)}</s></span>`;
+  return `<span class="hearts">${HEART.repeat(n)}<s>${HEART.repeat(max - n)}</s></span>`;
 }
 
 function friends() {

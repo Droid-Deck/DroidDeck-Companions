@@ -77,7 +77,9 @@ h3 { margin: 6px 0 4px; font-size: 11px; letter-spacing: 1.2px; text-transform: 
 .row.done .main div:first-child { color: var(--energy); }
 .good { color: var(--energy); } .warn { color: var(--gold); } .bad { color: var(--health); } .blue { color: var(--water); }
 .empty { color: var(--dim); padding: 10px; text-align: center; }
-.hearts { color: #ef6f8f; letter-spacing: -1px; font-size: 12px; }
+.hearts { color: #ef6f8f; display: inline-flex; gap: 1px; }
+.hearts svg { width: 11px; height: 10px; fill: currentColor; }
+.hearts s { display: inline-flex; gap: 1px; }
 .hearts s { color: #5b4636; text-decoration: none; }
 .chips { display: flex; flex-wrap: wrap; gap: 5px; padding: 4px 0; }
 .chip { display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; font-size: 12px; }
