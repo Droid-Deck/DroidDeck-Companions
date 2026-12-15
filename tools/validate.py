@@ -79,9 +79,19 @@ def manifest(data):
     for item in install.get("downloads", []):
         need(str(item.get("url", "")).startswith("https://"), "downloads must use https")
         need(SHA256.fullmatch(str(item.get("sha256", "")).lower()), "downloads need a sha256")
-        relative(item["to"], "downloads.to")
+        unzip = bool(item.get("unzip", False))
+        if item.get("from"):
+            relative(item["from"], "downloads.from")
+            need(unzip, 'downloads.from needs "unzip": true')
+        if not (unzip and not item.get("to")):
+            relative(item.get("to", ""), "downloads.to")
         if item.get("ifMissing"):
             relative(item["ifMissing"], "downloads.ifMissing")
+    for copy in install.get("copies", []):
+        relative(copy.get("from", ""), "copies.from")
+        relative(copy.get("to", ""), "copies.to")
+        if copy.get("ifMissing"):
+            relative(copy["ifMissing"], "copies.ifMissing")
     exe = install.get("exe")
     if exe is not None:
         replace = exe.get("replace", "")
