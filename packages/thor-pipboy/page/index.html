@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Thor Pip-Boy</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="/droiddeck/bridge.js"></script>
+</head>
+<body>
+  <div id="waiting" class="overlay">
+    <div class="big" id="waiting-title">WAITING FOR FALLOUT 4</div>
+    <div class="small" id="waiting-hint">Load a save. The Pip-Boy connects once the game is running.</div>
+    <ul id="setup" hidden></ul>
+  </div>
+  <main id="pip" hidden>
+    <nav id="tabs">
+      <button data-tab="stat" class="on">STAT</button>
+      <button data-tab="inv">INV</button>
+      <button data-tab="data">DATA</button>
+      <button data-tab="map">MAP</button>
+      <button data-tab="radio">RADIO</button>
+      <button data-tab="fav">FAV</button>
+    </nav>
+    <section id="stat" class="tab on"></section>
+    <section id="inv" class="tab">
+      <div id="inv-cats" class="subtabs"></div>
+      <div id="inv-list" class="scroll"></div>
+    </section>
+    <section id="data" class="tab"></section>
+    <section id="map" class="tab"><canvas id="map-canvas"></canvas><div id="map-label"></div></section>
+    <section id="radio" class="tab"></section>
+    <section id="fav" class="tab"></section>
+    <footer>
+      <span id="f-hp"></span>
+      <span id="f-level"></span>
+      <span id="f-ap"></span>
+      <span id="f-caps"></span>
+      <span id="f-weight"></span>
+    </footer>
+  </main>
+  <div id="toast" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
