@@ -7,7 +7,8 @@ const lines = [];
 let map = "";
 let noteTimer = null;
 let pollTimer = null;
-let quietUntil = 0;
+let pollUntil = 0;
+let inReply = false;
 
 function render() {
   const connected = droiddeck.status === "connected";
@@ -28,11 +29,14 @@ function note(text) {
 
 function receive(raw) {
   const line = raw.replace(/\u001b\[[0-9;]*m/g, "").trimEnd();
-  // `status` answers with "map     : <name> at: …"; the reply to our own poll stays out of the log.
-  const found = /^map\s*:\s*(\S+)/.exec(line);
+  // `status` answers with a block from "hostname:" to "#end" that holds "map     : <name> at: …".
+  // The game answers nothing while a map loads, so the reply to our own poll can come much later.
+  if (Date.now() < pollUntil && line.startsWith("hostname:")) inReply = true;
+  const found = /^map\s*:\s*(\S+)/.exec(line) || /^Host_NewGame on map (\S+)/.exec(line);
   if (found) map = found[1];
-  const polling = Date.now() < quietUntil;
-  if (!polling && line) {
+  const hidden = inReply;
+  if (inReply && line === "#end") { inReply = false; pollUntil = 0; }
+  if (!hidden && line) {
     lines.push(line);
     if (lines.length > MAX_LINES) lines.splice(0, lines.length - MAX_LINES);
   }
@@ -40,7 +44,8 @@ function receive(raw) {
 }
 
 function poll() {
-  quietUntil = Date.now() + 600;
+  if (Date.now() < pollUntil) return;
+  pollUntil = Date.now() + 60000;
   droiddeck.send("status");
 }
 
@@ -57,6 +62,8 @@ for (const button of document.querySelectorAll("#actions button")) {
 droiddeck.onMessage(receive);
 droiddeck.onStatus((status) => {
   clearInterval(pollTimer);
+  pollUntil = 0;
+  inReply = false;
   if (status === "connected") {
     setTimeout(poll, 500);
     pollTimer = setInterval(poll, 15000);

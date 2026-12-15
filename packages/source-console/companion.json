@@ -2,7 +2,7 @@
   "format": 1,
   "id": "source-console",
   "name": "Source Console",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "DroidDeck",
   "description": "Quick save and load, the current map and the game's console on the bottom screen, through Source's own console port. No mod needed.",
   "games": [{ "steam": 620 }],
