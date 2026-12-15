@@ -20,6 +20,24 @@
       "screenshot": "screenshots/isaac-duo.png"
     },
     {
+      "id": "skyrim-dual-screen",
+      "name": "Skyrim Dual Screen",
+      "version": "1.0.0",
+      "author": "andreyvelsk (plugin), DroidDeck (page)",
+      "description": "Health, magicka and stamina, your eight hotkeys, favourites, spells, shouts, skills and quests on the bottom screen; tap to equip, cast or drink. Needs SKSE and the Address Library.",
+      "games": [
+        489830
+      ],
+      "permissions": [
+        "commands",
+        "game-files:read"
+      ],
+      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/skyrim-dual-screen-1.0.0/skyrim-dual-screen-1.0.0.ddcompanion",
+      "sha256": "bc155bab78b271c14c77520788ddb2048563520cc0cf4b21ce604aac9cb71ded",
+      "size": 9763,
+      "screenshot": "screenshots/skyrim-dual-screen.png"
+    },
+    {
       "id": "source-console",
       "name": "Source Console",
       "version": "1.0.0",
@@ -35,6 +53,41 @@
       "sha256": "34441dd60e10f39bea6b9050413bdda8a94eaa2dcb57097df513581391c8b78e",
       "size": 3057,
       "screenshot": "screenshots/source-console.png"
+    },
+    {
+      "id": "stardew-dual-screen",
+      "name": "Stardew Dual Screen",
+      "version": "1.0.0",
+      "author": "Profmags (mod), DroidDeck (page)",
+      "description": "Your day, gold, energy, hotbar, backpack, quests, crops, machines, friends and bundles on the bottom screen; tap the hotbar to switch tools.",
+      "games": [
+        413150
+      ],
+      "permissions": [
+        "commands"
+      ],
+      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/stardew-dual-screen-1.0.0/stardew-dual-screen-1.0.0.ddcompanion",
+      "sha256": "63307cdcf648ee94224713b28aeee0987cc28ad39dce4c1dc95264ed39277a4b",
+      "size": 9602,
+      "screenshot": "screenshots/stardew-dual-screen.png"
+    },
+    {
+      "id": "thor-pipboy",
+      "name": "Thor Pip-Boy",
+      "version": "1.0.0",
+      "author": "harmssi (plugin), DroidDeck (page)",
+      "description": "A green-screen Pip-Boy for Fallout 4: stats, S.P.E.C.I.A.L., inventory, quests, map, radio and favourites; tap to equip or use. Needs F4SE and the Address Library for 1.11.240.",
+      "games": [
+        377160
+      ],
+      "permissions": [
+        "commands",
+        "game-files:read"
+      ],
+      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/thor-pipboy-1.0.0/thor-pipboy-1.0.0.ddcompanion",
+      "sha256": "f814f64e80dc6aa370070c672fe82cd18facb2b006fd5d520bc17e38fb90d217",
+      "size": 9640,
+      "screenshot": "screenshots/thor-pipboy.png"
     }
   ]
 }
