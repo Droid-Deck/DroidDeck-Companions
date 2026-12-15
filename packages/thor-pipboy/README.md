@@ -4,6 +4,14 @@ A green-screen Pip-Boy for Fallout 4 on the bottom screen: STAT with limbs and S
 
 It talks to the [Thor Pip-Boy](https://github.com/harmssi/thor-pipboy) F4SE plugin by harmssi (GPL-3.0-or-later) on `ws://127.0.0.1:8767`. This package draws its own page and does not use the project's Android app.
 
+## Screens
+
+On an AYN Thor, fed by the mock in `preview/`, so the data is a sample save. The last one is what the page shows until F4SE and the plugin are in place.
+
+<p><img src="../../screenshots/thor-pipboy/stat.png" width="400" alt="stat"> <img src="../../screenshots/thor-pipboy/inv.png" width="400" alt="inv"> <img src="../../screenshots/thor-pipboy/data.png" width="400" alt="data"></p>
+<p><img src="../../screenshots/thor-pipboy/map.png" width="400" alt="map"> <img src="../../screenshots/thor-pipboy/radio.png" width="400" alt="radio"> <img src="../../screenshots/thor-pipboy/fav.png" width="400" alt="fav"></p>
+<p><img src="../../screenshots/thor-pipboy/waiting.png" width="400" alt="waiting"></p>
+
 ## What DroidDeck sets up
 
 - **ThorPipBoy.dll 0.2.0** from the [project's release](https://github.com/harmssi/thor-pipboy/releases/tag/v0.2.0), pinned by sha256, in `Data/F4SE/Plugins`.

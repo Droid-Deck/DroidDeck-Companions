@@ -16,6 +16,8 @@ Companion pages for PC games on the bottom screen of dual-screen handhelds (AYN 
 | <img src="screenshots/stardew-dual-screen.png" width="360"> | **[Stardew Dual Screen](packages/stardew-dual-screen)**<br>The day, gold, energy, hotbar, backpack, quests, crops, machines, friends and bundles; tap the hotbar to switch tools. | Stardew Valley | Profmags's [Stardew Dual Screen Mod](https://github.com/JoeCorrell/AYN-Thor-Dualscreen-Mods) and SMAPI, both fetched from their releases. |
 | <img src="screenshots/thor-pipboy.png" width="360"> | **[Thor Pip-Boy](packages/thor-pipboy)**<br>A green-screen Pip-Boy: stats, inventory, quests, map, radio and favourites; tap to equip or use. | Fallout 4 | [Thor Pip-Boy](https://github.com/harmssi/thor-pipboy)'s F4SE plugin by harmssi, fetched from its release. You add F4SE and the Address Library. |
 
+The Skyrim, Stardew and Fallout 4 screenshots are from an AYN Thor with each page fed by the mock in its `preview/` folder; each package's README has every tab.
+
 ## How it works
 
 `companions.json` lists each package's zip (a GitHub release asset), its sha256 and size, its games and permissions. DroidDeck reads it from this repository and installs a package only if the download matches. CI ([`tools/validate.py`](tools/validate.py)) downloads every listed zip and checks it against the same rules DroidDeck applies, and that the entry matches the package's own `companion.json`. The format is described in DroidDeck's [`docs/development/bottom-screen-companion-api.md`](https://github.com/Droid-Deck/DroidDeck/blob/main/docs/development/bottom-screen-companion-api.md#companion-packages).
