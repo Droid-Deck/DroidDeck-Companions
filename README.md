@@ -18,6 +18,15 @@ Companion pages for PC games on the bottom screen of dual-screen handhelds (AYN 
 
 The Skyrim, Stardew and Fallout 4 screenshots are from an AYN Thor with each page fed by the mock in its `preview/` folder; each package's README has every tab.
 
+## On a real device
+
+Both screens of an AYN Thor, each with the game running and its companion on the bottom screen.
+
+| Stardew Valley with Stardew Dual Screen | Portal 2 with Source Console |
+| --- | --- |
+| <img src="screenshots/dual-screen/stardew-dual-screen.jpg" width="420"> | <img src="screenshots/dual-screen/source-console.jpg" width="420"> |
+| A new farm on day one: the hotbar on the bottom screen switched the game to the axe. | Quick save and the FPS counter (top left) pressed on the bottom screen; the map name comes from the game's own console. |
+
 ## How it works
 
 `companions.json` lists each package's zip (a GitHub release asset), its sha256 and size, its games and permissions. DroidDeck reads it from this repository and installs a package only if the download matches. CI ([`tools/validate.py`](tools/validate.py)) downloads every listed zip and checks it against the same rules DroidDeck applies, and that the entry matches the package's own `companion.json`. The format is described in DroidDeck's [`docs/development/bottom-screen-companion-api.md`](https://github.com/Droid-Deck/DroidDeck/blob/main/docs/development/bottom-screen-companion-api.md#companion-packages).
