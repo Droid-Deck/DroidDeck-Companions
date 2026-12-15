@@ -11,7 +11,10 @@ Companion pages for PC games on the bottom screen of dual-screen handhelds (AYN 
 | | Package | Game | How it talks to the game |
 | --- | --- | --- | --- |
 | <img src="screenshots/isaac-duo.png" width="360"> | **[Isaac Duo](packages/isaac-duo)**<br>Map, pickups, items, stats and item descriptions; tap to use your active and pocket items. | The Binding of Isaac: Repentance(+) | [isaacDuo](https://github.com/Kyss007/isaacDuo)'s Lua mod by Kyss007, unchanged, with the REPENTOGON launcher fetched from its official release |
+| <img src="screenshots/skyrim-dual-screen.png" width="360"> | **[Skyrim Dual Screen](packages/skyrim-dual-screen)**<br>Vitals, the eight hotkeys, items, spells and shouts, skills and quests; tap to equip, cast, drink or track. | The Elder Scrolls V: Skyrim Special Edition | [SkyrimWebSocket](https://github.com/andreyvelsk/SkyrimWebSocket)'s SKSE plugin by andreyvelsk (MIT), fetched from its release. You add SKSE and the Address Library. |
 | <img src="screenshots/source-console.png" width="360"> | **[Source Console](packages/source-console)**<br>Quick save and load, the current map and the live console. | Portal 2 | The game's own console port (`-netconport`), password-protected with a secret DroidDeck makes. No mod. |
+| <img src="screenshots/stardew-dual-screen.png" width="360"> | **[Stardew Dual Screen](packages/stardew-dual-screen)**<br>The day, gold, energy, hotbar, backpack, quests, crops, machines, friends and bundles; tap the hotbar to switch tools. | Stardew Valley | Profmags's [Stardew Dual Screen Mod](https://github.com/JoeCorrell/AYN-Thor-Dualscreen-Mods) and SMAPI, both fetched from their releases. |
+| <img src="screenshots/thor-pipboy.png" width="360"> | **[Thor Pip-Boy](packages/thor-pipboy)**<br>A green-screen Pip-Boy: stats, inventory, quests, map, radio and favourites; tap to equip or use. | Fallout 4 | [Thor Pip-Boy](https://github.com/harmssi/thor-pipboy)'s F4SE plugin by harmssi, fetched from its release. You add F4SE and the Address Library. |
 
 ## How it works
 
