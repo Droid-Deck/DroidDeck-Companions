@@ -2,7 +2,7 @@
   "format": 1,
   "id": "stardew-dual-screen",
   "name": "Stardew Dual Screen",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Profmags (mod), DroidDeck (page)",
   "description": "Your day, gold, energy, hotbar, backpack, quests, crops, machines, friends and bundles on the bottom screen; tap the hotbar to switch tools.",
   "games": [{ "steam": 413150 }],

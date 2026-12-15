@@ -5,11 +5,13 @@ const $ = (id) => document.getElementById(id);
 const CURSES = [[1, "Darkness"], [2, "Labyrinth"], [4, "the Lost"], [8, "the Unknown"], [16, "the Cursed"], [32, "the Maze"], [64, "the Blind"], [128, "the Giant"]];
 const ROOM_GLYPHS = {
   2: ["$", "#e8c14a"], 4: ["★", "#f2d45c"], 5: ["☠", "#e25d4e"], 6: ["☠", "#d08a6a"], 7: ["?", "#9fb6d9"], 8: ["?", "#c9a0e8"],
-  9: ["♣", "#7fc77f"], 10: ["✝", "#c25a9d"], 11: ["⚔", "#e25d4e"], 12: ["▤", "#c9b48a"], 13: ["▲", "#d05050"], 14: ["⛧", "#e25d4e"],
+  9: ["♧", "#7fc77f"], 10: ["✝", "#c25a9d"], 11: ["⚔", "#e25d4e"], 12: ["▤", "#c9b48a"], 13: ["▲", "#d05050"], 14: ["⛧", "#e25d4e"],
   15: ["✦", "#f4f0d0"], 17: ["☠", "#f2d45c"], 18: ["z", "#9fb6d9"], 19: ["z", "#9fb6d9"], 20: ["▣", "#c9b48a"], 21: ["⚄", "#f4f0d0"],
   24: ["✪", "#9fd0f2"], 29: ["?", "#e25d4e"],
 };
-const ICON_TEXT = { ArrowUp: "↑", ArrowDown: "↓", Heart: "♥", HalfHeart: "♡", SoulHeart: "♥", BlackHeart: "♥", Coin: "¢", Bomb: "●", Key: "⚷", Card: "▭", Pill: "◖", Battery: "⚡" };
+// Android's WebView draws ♥, ♣ and ⚡ as colour emoji whatever the colour asked for, so the page avoids them.
+const HEART = '<svg viewBox="0 0 10 9" width="0.9em" height="0.8em" fill="currentColor" aria-hidden="true"><path d="M5 9 .9 4.8A2.5 2.5 0 0 1 5 1.4a2.5 2.5 0 0 1 4.1 3.4Z"/></svg>';
+const ICON_TEXT = { ArrowUp: "↑", ArrowDown: "↓", Heart: HEART, HalfHeart: "♡", SoulHeart: HEART, BlackHeart: HEART, Coin: "¢", Bomb: "●", Key: "⚷", Card: "▭", Pill: "◖", Battery: "ϟ" };
 
 let s = fresh();
 function fresh() {
