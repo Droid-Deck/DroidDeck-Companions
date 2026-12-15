@@ -22,7 +22,7 @@
     {
       "id": "skyrim-dual-screen",
       "name": "Skyrim Dual Screen",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "andreyvelsk (plugin), DroidDeck (page)",
       "description": "Health, magicka and stamina, your eight hotkeys, favourites, spells, shouts, skills and quests on the bottom screen; tap to equip, cast or drink. Needs SKSE and the Address Library.",
       "games": [
@@ -32,9 +32,9 @@
         "commands",
         "game-files:read"
       ],
-      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/skyrim-dual-screen-1.0.1/skyrim-dual-screen-1.0.1.ddcompanion",
-      "sha256": "60f13ad4b14ca36b239343bab46976189f318f6ab98f2edf47ca353d44972752",
-      "size": 10145,
+      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/skyrim-dual-screen-1.0.2/skyrim-dual-screen-1.0.2.ddcompanion",
+      "sha256": "b2f4cc0359e9cdcd2d777286e072f7eca71b9eda6bf7b491618a46ce54e25059",
+      "size": 10370,
       "screenshot": "screenshots/skyrim-dual-screen.png"
     },
     {
@@ -74,7 +74,7 @@
     {
       "id": "thor-pipboy",
       "name": "Thor Pip-Boy",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "harmssi (plugin), DroidDeck (page)",
       "description": "A green-screen Pip-Boy for Fallout 4: stats, S.P.E.C.I.A.L., inventory, quests, map, radio and favourites; tap to equip or use. Needs F4SE and the Address Library for 1.11.240.",
       "games": [
@@ -84,9 +84,9 @@
         "commands",
         "game-files:read"
       ],
-      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/thor-pipboy-1.0.0/thor-pipboy-1.0.0.ddcompanion",
-      "sha256": "f814f64e80dc6aa370070c672fe82cd18facb2b006fd5d520bc17e38fb90d217",
-      "size": 9640,
+      "url": "https://github.com/Droid-Deck/DroidDeck-Companions/releases/download/thor-pipboy-1.0.1/thor-pipboy-1.0.1.ddcompanion",
+      "sha256": "1a439a9ebc3e1b5a33189a7753b2f47bad7e31f50f2e543f481959bb857eb0c7",
+      "size": 10008,
       "screenshot": "screenshots/thor-pipboy.png"
     }
   ]
