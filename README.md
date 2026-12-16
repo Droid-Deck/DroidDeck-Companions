@@ -25,7 +25,7 @@ Both screens of an AYN Thor, each with the game running and its companion on the
 | Stardew Valley with Stardew Dual Screen | Portal 2 with Source Console | Skyrim Special Edition with Skyrim Dual Screen | Fallout 4 with Thor Pip-Boy |
 | --- | --- | --- | --- |
 | <img src="screenshots/dual-screen/stardew-dual-screen.jpg" width="300"> | <img src="screenshots/dual-screen/source-console.jpg" width="300"> | <img src="screenshots/dual-screen/skyrim-dual-screen.jpg" width="300"> | <img src="screenshots/dual-screen/thor-pipboy.jpg" width="300"> |
-| A new farm on day one: the hotbar on the bottom screen switched the game to the axe. | Quick save and the FPS counter (top left) pressed on the bottom screen; the map name comes from the game's own console. | In the Sleeping Giant Inn: health, magicka, stamina, level, gold, carry weight and the potions in the pack, read from the game through SKSE. | Outside Diamond City at night: level, HP, AP, XP, S.P.E.C.I.A.L., limb condition, rads, caps and carry weight, read from the game through F4SE. |
+| A new farm on day one: the hotbar on the bottom screen switched the game to the axe. | Quick save and the FPS counter (top left) pressed on the bottom screen; the map name comes from the game's own console. | In the Sleeping Giant Inn: health, magicka, stamina, level, gold, carry weight and the potions in the pack, read from the game through SKSE. | Outside Diamond City at noon: the HP bar in the game's HUD matches the page. Level, HP, AP, XP, S.P.E.C.I.A.L., limb condition, rads, caps and carry weight, read from the game through F4SE. |
 
 ## How it works
 
