@@ -138,6 +138,11 @@ def entry(item, download):
     need(SHA256.fullmatch(item["sha256"]), "sha256 must be 64 lowercase hex digits")
     need(isinstance(item.get("size"), int) and 0 < item["size"] <= MAX_BYTES, "size must be the zip's size in bytes")
     need(item.get("games") and all(isinstance(g, int) for g in item["games"]), "games must list Steam app ids")
+    names = item.get("gameNames", {})
+    need(isinstance(names, dict) and all(
+        key in {str(g) for g in item["games"]} and isinstance(name, str) and name.strip()
+        for key, name in names.items()
+    ), "gameNames must map listed Steam app ids to nonblank titles")
     need(set(item.get("permissions", [])) <= PERMISSIONS, "unknown permissions")
     shot = item.get("screenshot")
     need(shot is None or (ROOT / shot).is_file(), f"screenshot {shot} is not in the repository")

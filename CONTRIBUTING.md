@@ -11,6 +11,7 @@ The catalog lists packages; it does not hold yours. Keep your package in your ow
      "id": "my-game", "name": "My Game", "version": "1.0.0", "author": "you",
      "description": "One sentence: what the page shows.",
      "games": [123456],
+     "gameNames": {"123456": "My Game"},
      "permissions": ["commands"],
      "url": "https://github.com/you/my-game-companion/releases/download/v1.0.0/my-game-1.0.0.ddcompanion",
      "sha256": "…", "size": 12345,
@@ -18,7 +19,7 @@ The catalog lists packages; it does not hold yours. Keep your package in your ow
    }
    ```
 
-   `id`, `version`, `games` and `permissions` must match the package's `companion.json`. `sha256` and `size` are those of the zip (`sha256sum`, `stat`).
+   `id`, `version`, `games` and `permissions` must match the package's `companion.json`. `sha256` and `size` are those of the zip (`sha256sum`, `stat`). Optional `gameNames` maps a listed Steam app ID to its Steam title so players can see it without installing the game first.
 4. Add `screenshots/<id>.png`: the bottom screen with the game running, ideally the top and bottom screens stacked (top above bottom).
 5. Run `python tools/validate.py --download --only <id>`. CI runs the same check on every pull request.
 

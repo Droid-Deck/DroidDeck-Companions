@@ -10,6 +10,7 @@
       "games": [
         250900
       ],
+      "gameNames": {"250900": "The Binding of Isaac: Rebirth"},
       "permissions": [
         "commands",
         "game-files:read"
@@ -28,6 +29,7 @@
       "games": [
         1799840
       ],
+      "gameNames": {"1799840": "Queen's Domain"},
       "permissions": [
         "game-files:read"
       ],
@@ -45,6 +47,7 @@
       "games": [
         489830
       ],
+      "gameNames": {"489830": "The Elder Scrolls V: Skyrim Special Edition"},
       "permissions": [
         "commands",
         "game-files:read"
@@ -63,6 +66,7 @@
       "games": [
         620
       ],
+      "gameNames": {"620": "Portal 2"},
       "permissions": [
         "commands"
       ],
@@ -80,6 +84,7 @@
       "games": [
         413150
       ],
+      "gameNames": {"413150": "Stardew Valley"},
       "permissions": [
         "commands"
       ],
@@ -97,6 +102,7 @@
       "games": [
         377160
       ],
+      "gameNames": {"377160": "Fallout 4"},
       "permissions": [
         "commands",
         "game-files:read"
