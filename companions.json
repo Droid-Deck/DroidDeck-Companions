@@ -2,6 +2,24 @@
   "version": 1,
   "packages": [
     {
+      "id": "ball-x-pit-ds",
+      "name": "Ball x Pit DS",
+      "version": "0.1.4",
+      "author": "CD's Retro Corner",
+      "description": "Your run's health, XP, gold and damage, the evolutions you can make right now, the full recipe guide and your unlocks, drawn with the game's own icons.",
+      "games": [
+        2062430
+      ],
+      "gameNames": {"2062430": "BALL x PIT"},
+      "permissions": [
+        "commands"
+      ],
+      "url": "https://github.com/TheCDJohnson/DroidDeck-Companions/releases/download/ball-x-pit-ds-0.1.4/ball-x-pit-ds-0.1.4.ddcompanion",
+      "sha256": "ddba2eb3a0451ffc4eff44e52b589cb4cadbb458db1fe9ea5779bd566b785df4",
+      "size": 57208,
+      "screenshot": "screenshots/ball-x-pit-ds.png"
+    },
+    {
       "id": "isaac-duo",
       "name": "Isaac Duo",
       "version": "1.0.1",
@@ -21,9 +39,27 @@
       "screenshot": "screenshots/isaac-duo.png"
     },
     {
+      "id": "megabonk-ds",
+      "name": "Megabonk DS",
+      "version": "0.1.2",
+      "author": "CD's Retro Corner",
+      "description": "A big map of the stage you can drag, zoom and pin, a damage meter with your average DPS over the last 60 seconds, and your character's stats, weapons, tomes and items, drawn with the game's own map and icons.",
+      "games": [
+        3405340
+      ],
+      "gameNames": {"3405340": "Megabonk"},
+      "permissions": [
+        "commands"
+      ],
+      "url": "https://github.com/TheCDJohnson/DroidDeck-Companions/releases/download/megabonk-ds-0.1.2/megabonk-ds-0.1.2.ddcompanion",
+      "sha256": "bc206a85f9e48d61d0ddcfb8fc996f120636294f608d86d0fef9712053926ba4",
+      "size": 65652,
+      "screenshot": "screenshots/megabonk-ds.png"
+    },
+    {
       "id": "queens-domain-ds",
-      "name": "Queen's Domain DS",
-      "version": "0.3.0",
+      "name": "Queens Domain DS",
+      "version": "0.4.1",
       "author": "CD'sRetroCorner",
       "description": "Live area map, vitals, XP, weapon stats, coins and consumables for Queen's Domain. Installs the UE4SS mod loader and a small read-only Lua mod.",
       "games": [
@@ -33,9 +69,9 @@
       "permissions": [
         "game-files:read"
       ],
-      "url": "https://github.com/TheCDJohnson/Queens-Domain-DS/releases/download/v0.3.0/queens-domain-ds-0.3.0.ddcompanion",
-      "sha256": "8a8f88ddb6e7daf9b3437330bd87f43ce2614ef379f9425f7583438a28c4c098",
-      "size": 209720,
+      "url": "https://github.com/TheCDJohnson/DroidDeck-Companions/releases/download/queens-domain-ds-0.4.1/queens-domain-ds-0.4.1.ddcompanion",
+      "sha256": "2a5175a0926c85248d0e7f56bdb548c24320166075b1206d7ceef1f2e1374030",
+      "size": 299890,
       "screenshot": "screenshots/queens-domain-ds.png"
     },
     {
