@@ -20,6 +20,25 @@
       "screenshot": "screenshots/ball-x-pit-ds.png"
     },
     {
+      "id": "dread-delusion-ds",
+      "name": "Dread Delusion DS",
+      "version": "0.6.4",
+      "author": "andreyvelsk",
+      "description": "The game's journal on the DroidDeck bottom screen: quick slots and spell slots (tap to select or use) and the world map with regions, landmarks and the player marker.",
+      "games": [
+        1574240
+      ],
+      "gameNames": {"1574240": "Dread Delusion"},
+      "permissions": [
+        "commands",
+        "game-files:read"
+      ],
+      "url": "https://github.com/andreyvelsk/Dread-Delusion-DS/releases/download/v0.6.4/dread-delusion-ds-0.6.4.ddcompanion",
+      "sha256": "ca521db307ad8ef6fa2f2695add7e0c23b8976bc76578dcf658e51160dfaedce",
+      "size": 90583,
+      "screenshot": "screenshots/dreaddelusion.png"
+    },
+    {
       "id": "isaac-duo",
       "name": "Isaac Duo",
       "version": "1.0.1",
